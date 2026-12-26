@@ -28,7 +28,7 @@ jobs:
           node-version: 24.23.0
       - run: npm ci --ignore-scripts
       - run: npm run typecheck
-      - uses: curlewlabs-com/ci-baseline/typed@aa4c667c83f780115af31dadfbef8304023a8344 # v0.3.24
+      - uses: curlewlabs-com/ci-baseline/typed@bc1e2825bd4c68f75dae58846cd0597f10a1d8aa # v0.3.25
       - run: npm test
       # The tests import the TypeScript source; this proves the tarball a
       # consumer installs resolves the public entries and that the Worker
@@ -77,7 +77,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: curlewlabs-com/ci-baseline@aa4c667c83f780115af31dadfbef8304023a8344 # v0.3.24
+      - uses: curlewlabs-com/ci-baseline@bc1e2825bd4c68f75dae58846cd0597f10a1d8aa # v0.3.25
 
   conclusion:
     # The one check branch protection requires, so adding a job means listing it
